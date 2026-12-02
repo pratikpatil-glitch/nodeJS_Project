@@ -1,0 +1,2 @@
+Hello, i am learning fs module
+ i am learning typescript too.

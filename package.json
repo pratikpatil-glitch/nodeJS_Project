@@ -1,0 +1,33 @@
+{
+  "name": "node_typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc --watch",
+    "https": "tsx src/http_module/http_code.ts",
+    "fileAsync": "tsx src/file_module/AsyncFile.ts.ts",
+    "fileSync": "tsx src/file_module/sysncFile.ts",
+    "os": "tsx src/os_module/os.ts",
+    "path": "tsx src/path_module/path_code.ts",
+    "process": "tsx src/process_Object/process_obj.ts",
+    "buffer": "tsx src/buffer/buffer.ts",
+    "stream": "tsx src/streams/streams.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "nodemon": "^3.1.14"
+  }
+}
